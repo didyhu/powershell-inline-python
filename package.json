@@ -1,0 +1,27 @@
+{
+  "name": "powershell-inline-python",
+  "version": "1.0.0",
+  "description": "OpenCode skill: safely run inline Python code in Windows PowerShell without quoting conflicts",
+  "keywords": [
+    "opencode",
+    "agent-skills",
+    "skills",
+    "powershell",
+    "python",
+    "inline-python",
+    "quoting"
+  ],
+  "homepage": "https://github.com/didyhu/powershell-inline-python#readme",
+  "bugs": {
+    "url": "https://github.com/didyhu/powershell-inline-python/issues"
+  },
+  "license": "MIT",
+  "author": "",
+  "files": [
+    "skills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/didyhu/powershell-inline-python.git"
+  }
+}
